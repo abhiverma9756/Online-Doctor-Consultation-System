@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CarePlus Clinic — Your health, our priority</title>
+  <meta name="description" content="CarePlus Clinic offers compassionate healthcare with modern facilities, expert doctors, and easy online appointments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__wrap">
+      <a class="brand" href="#">
+        <img src="logo.jpg" alt="" aria-hidden="true" />
+        <span class="brand__text">CarePlus Clinic</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle menu</span>
+        <div class="nav-toggle__bars"></div>
+      </button>
+
+      <nav id="primary-nav" class="nav">
+        <ul class="nav__list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#doctors">Doctors</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="#appointment">Book appointment</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Clinic intro">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <h1>Your health, our priority</h1>
+        <p>Compassionate care, modern facilities, and experienced doctors—designed around you and your family.</p>
+        <div class="hero__actions">
+          <a href="#appointment" class="btn btn--primary">Book now</a>
+          <a href="#services" class="btn btn--ghost">Explore services</a>
+        </div>
+        <ul class="hero__highlights">
+          <li><strong>24/7 Support:</strong> Urgent care and teleconsultation</li>
+          <li><strong>Trusted Experts:</strong> Board-certified physicians</li>
+          <li><strong>Affordable Plans:</strong> Insurance-friendly packages</li>
+        </ul>
+      </div>
+      <div class="hero__image">
+        <img src="OIP.webp" alt="Doctor comforting a patient" />
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- Services -->
+    <section id="services" class="section section--pad">
+      <div class="container">
+        <div class="section__header">
+          <h2>Services we offer</h2>
+          <p>From preventive wellness to specialized treatments—care that’s comprehensive and personal.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🩺</div>
+            <h3>General medicine</h3>
+            <p>Routine checkups, chronic care, and health consults for all ages.</p>
+            <a href="#" class="card__link">Learn more</a>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🦷</div>
+            <h3>Dental care</h3>
+            <p>Cleanings, fillings, cosmetic dentistry, and orthodontics.</p>
+            <a href="#" class="card__link">Learn more</a>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">👁️</div>
+            <h3>Eye clinic</h3>
+            <p>Vision tests, lens prescriptions, and minor procedures.</p>
+            <a href="#" class="card__link">Learn more</a>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🧪</div>
+            <h3>Diagnostics</h3>
+            <p>Lab tests, imaging, and preventive screening packages.</p>
+            <a href="#" class="card__link">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors -->
+    <section id="doctors" class="section section--alt section--pad">
+      <div class="container">
+        <div class="section__header">
+          <h2>Meet our doctors</h2>
+          <p>Experienced, empathetic, and committed to evidence-based care.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="profile">
+            <img src="one.jpg" alt="Dr. Aditi Kumar" class="profile__photo" />
+            <div class="profile__body">
+              <h3>Dr. Aditi Verma</h3>
+              <p class="profile__role">General Physician</p>
+              <p>10+ years in primary care, lifestyle medicine, and telehealth.</p>
+              <button class="btn btn--ghost btn--sm" data-doctor="Aditi Kumar">Book with Dr. Aditi</button>
+            </div>
+          </article>
+
+          <article class="profile">
+            <img src="two.avif" alt="Dr. Rohan Mehta" class="profile__photo" />
+            <div class="profile__body">
+              <h3>Dr. Rohan Mehta</h3>
+              <p class="profile__role">Dentist</p>
+              <p>Cosmetic dentistry, pediatric care, and painless procedures.</p>
+              <button class="btn btn--ghost btn--sm" data-doctor="Rohan Mehta">Book with Dr. Rohan</button>
+            </div>
+          </article>
+
+          <article class="profile">
+            <img src="three.avif" alt="Dr. Neha Singh" class="profile__photo" />
+            <div class="profile__body">
+              <h3>Dr. Neha Singh</h3>
+              <p class="profile__role">Ophthalmologist</p>
+              <p>Advanced diagnostics, LASIK screening, and vision therapy.</p>
+              <button class="btn btn--ghost btn--sm" data-doctor="Neha Singh">Book with Dr. Neha</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--pad">
+      <div class="container">
+        <div class="section__header">
+          <h2>Why choose CarePlus</h2>
+          <p>We combine people-first care with modern diagnostics and transparent pricing.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div>
+            <ul class="list">
+              <li><strong>Patient-first:</strong> Clear communication and shared decision-making.</li>
+              <li><strong>Modern tech:</strong> EHR, online booking, and secure records.</li>
+              <li><strong>Integrated care:</strong> Specialists, labs, and pharmacy under one roof.</li>
+              <li><strong>Community:</strong> Outreach, health camps, and preventive programs.</li>
+            </ul>
+            <a href="#appointment" class="btn btn--primary">Make an appointment</a>
+          </div>
+          <div class="about__panel">
+            <h3>Our promise</h3>
+            <p>We respect your time, your privacy, and your preferences. Every visit is guided by empathy and science.</p>
+            <div class="stats">
+              <div class="stat"><span class="stat__num">15+</span><span class="stat__label">Years</span></div>
+              <div class="stat"><span class="stat__num">30k+</span><span class="stat__label">Patients</span></div>
+              <div class="stat"><span class="stat__num">4.8</span><span class="stat__label">Rating</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment -->
+    <section id="appointment" class="section section--alt section--pad">
+      <div class="container">
+        <div class="section__header">
+          <h2>Book an appointment</h2>
+          <p>Fill the form and we’ll confirm your slot via phone or email.</p>
+        </div>
+
+        <form id="appointment-form" class="form" novalidate>
+          <div class="grid grid--2">
+            <div class="form__field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+              <small class="form__error" data-error-for="name"></small>
+            </div>
+            <div class="form__field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g., 9876543210" required />
+              <small class="form__error" data-error-for="phone"></small>
+            </div>
+            <div class="form__field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+              <small class="form__error" data-error-for="email"></small>
+            </div>
+            <div class="form__field">
+              <label for="service">Service</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>General medicine</option>
+                <option>Dental care</option>
+                <option>Eye clinic</option>
+                <option>Diagnostics</option>
+              </select>
+              <small class="form__error" data-error-for="service"></small>
+            </div>
+            <div class="form__field">
+              <label for="date">Preferred date</label>
+              <input type="date" id="date" name="date" required />
+              <small class="form__error" data-error-for="date"></small>
+            </div>
+            <div class="form__field">
+              <label for="time">Preferred time</label>
+              <input type="time" id="time" name="time" required />
+              <small class="form__error" data-error-for="time"></small>
+            </div>
+            <div class="form__field form__field--full">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Symptoms, preferences, or other details"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary">Request booking</button>
+        </form>
+
+        <dialog id="booking-modal" class="modal">
+          <div class="modal__content">
+            <h3>Appointment requested</h3>
+            <p>Thank you! Our team will contact you to confirm the schedule shortly.</p>
+            <button class="btn btn--ghost" id="close-modal">Close</button>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section section--pad">
+      <div class="container">
+        <div class="section__header">
+          <h2>What patients say</h2>
+          <p>Real stories of care and recovery.</p>
+        </div>
+
+        <div class="testimonials">
+          <figure class="testimonial">
+            <blockquote>
+              “The doctors listened patiently and explained everything clearly. Booking was quick and easy.”
+            </blockquote>
+            <figcaption>— Sana R.</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “Clean facility, kind staff, and transparent pricing. Highly recommend CarePlus.”
+            </blockquote>
+            <figcaption>— Arjun T.</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “Teleconsultation helped me get timely advice without travel. Great experience!”
+            </blockquote>
+            <figcaption>— Meera P.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="brand" href="#">
+          <img src="new.webp" alt="" aria-hidden="true" />
+          <span class="brand__text">CarePlus Clinic</span>
+        </a>
+        <p class="footer__about">Modern, compassionate healthcare for families in Meerut and beyond.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="list">
+          <li><strong>Phone:</strong> +91 97569 20025</li>
+          <li><strong>Email:</strong> abhishekkumar0720056@gmail.com</li>
+          <li><strong>Address:</strong> C.C.S.U Meerut, UP</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul class="list">
+          <li><strong>Mon–Sat:</strong> 8:00 AM – 8:00 PM</li>
+          <li><strong>Sun:</strong> 10:00 AM – 2:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> CarePlus Clinic. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
